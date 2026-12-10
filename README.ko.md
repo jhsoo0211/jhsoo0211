@@ -1,6 +1,6 @@
 [English](./README.md) · [한국어](./README.ko.md)
 
-# 👋 정현수 | Backend & Data Engineer
+# 정현수 | Backend & Data Engineer
 
 <p align="center">
   <img src="assets/portfolio-reel.svg" alt="jhsoo0211 포트폴리오 소개 애니메이션" width="100%">
@@ -8,9 +8,9 @@
 
 건국대학교 컴퓨터공학부 · Seoul
 
-백엔드 시스템과 AI 연동에 관심이 많은 학생 개발자입니다. 다양한 활동을 통해 경험을 쌓으며, 복잡한 시스템을 깔끔하게 구조화하는 데 집중하고 있습니다.
+백엔드 시스템과 AI 연동을 만드는 학생 개발자입니다. 시스템 구조를 단순하게 유지하는 데 신경 씁니다.
 
-최근에는 다음과 같은 문제를 직접 구현했습니다.
+최근에 구현한 것은 다음과 같습니다.
 - **IfSave**에서 소비 시점의 가상 매수 수량을 먼저 확정하고, 이후 시세로 기회비용을 계산하는 금융 백엔드
 - **MarkLens**에서 KIPRIS 데이터를 수집·정제한 뒤 OpenCLIP 임베딩과 FAISS 검색 API로 연결하는 데이터 파이프라인
 - **분산 공유 편집기**에서 Ricart–Agrawala 상호배제와 Lamport clock으로 동시 편집 순서를 맞추는 분산 로직

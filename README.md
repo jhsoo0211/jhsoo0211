@@ -1,6 +1,6 @@
 [English](./README.md) · [한국어](./README.ko.md)
 
-# 👋 JEONGHYEONSU | Backend & Data Engineer
+# JEONGHYEONSU | Backend & Data Engineer
 
 <p align="center">
   <img src="assets/portfolio-reel.svg" alt="jhsoo0211 포트폴리오 소개 애니메이션" width="100%">
@@ -8,9 +8,9 @@
 
 Computer Science & Engineering at Konkuk University · Seoul, Korea
 
-Student developer building backend systems and exploring AI integrations. Always eager to learn, build, and keep my architecture clean.
+Student developer working on backend systems and AI integrations, with a focus on keeping system structure clear.
 
-Recent work includes:
+Recent work:
 - a financial backend that fixes a hypothetical position at purchase time and calculates its later opportunity cost,
 - a KIPRIS → OpenCLIP → FAISS pipeline for trademark-image retrieval,
 - and a distributed shared editor using Ricart–Agrawala mutual exclusion and Lamport clocks.
