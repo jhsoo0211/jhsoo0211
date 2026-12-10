@@ -2,6 +2,10 @@
 
 # 👋 JEONGHYEONSU | Backend & Data Engineer
 
+<p align="center">
+  <img src="assets/portfolio-reel.svg" alt="jhsoo0211 포트폴리오 소개 애니메이션" width="100%">
+</p>
+
 Computer Science & Engineering at Konkuk University · Seoul, Korea
 
 Student developer building backend systems and exploring AI integrations. Always eager to learn, build, and keep my architecture clean.

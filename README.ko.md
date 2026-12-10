@@ -2,6 +2,10 @@
 
 # 👋 정현수 | Backend & Data Engineer
 
+<p align="center">
+  <img src="assets/portfolio-reel.svg" alt="jhsoo0211 포트폴리오 소개 애니메이션" width="100%">
+</p>
+
 건국대학교 컴퓨터공학부 · Seoul
 
 백엔드 시스템과 AI 연동에 관심이 많은 학생 개발자입니다. 다양한 활동을 통해 경험을 쌓으며, 복잡한 시스템을 깔끔하게 구조화하는 데 집중하고 있습니다.
