@@ -20,6 +20,16 @@
 
 Java 21 · Spring Boot 3 · PostgreSQL 16 · 비공개 저장소
 
+### DJ Bank · 거래배터리 (디딤)
+
+`2026.10–12` · 더존비즈온 × 신한금융그룹 제주은행 미래내일 일경험 프로젝트 · 성과공유회 우수상 (12/21)
+
+회계·자금 실무자의 요구를 ERP 거래 이력 기반 거래처 관리 기능으로 구체화했습니다. 기능·데이터 기획, HTML 웹 PoC 구현과 최종 발표를 담당했습니다. 거래처 상태를 3칸 배터리로 보여 주고 우호·주의 대상 선별, 상태 변화 사유 확인, 담당자 문의로 연결합니다. 실제 은행·ERP 운영 연동이나 외부 신용평가가 아닌 PoC입니다.
+
+<img src="assets/djbank-transaction-battery.jpg" alt="디딤팀 팜플렛의 거래배터리 그래픽" width="280"/>
+
+[수상 기사](https://www.etnews.com/20261222000345)
+
 ### [MarkLens](https://github.com/davinida/marklens/tree/develop)
 
 졸업 프로젝트 · 3인 팀에서 데이터 인프라와 백엔드 담당

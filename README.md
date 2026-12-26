@@ -20,6 +20,16 @@ IfSave shows what a purchase would be worth today if the money had gone into ano
 
 Java 21 · Spring Boot 3 · PostgreSQL 16 · private repository
 
+### DJ Bank · Transaction Battery
+
+`2026.10–12` · Didim team, DOUZONE Bizon × Jeju Bank (Shinhan Financial Group) work-experience project · Excellence Award, 21 Dec 2026
+
+I helped translate accounting and treasury users' needs into an ERP transaction-history-based account management web PoC. I worked on feature/data planning, HTML prototyping, and the final presentation. The three-level battery helps staff prioritize counterparties, review changes and their reasons, and prepare follow-up actions. This is a prototype, not a deployed banking integration or credit score.
+
+<img src="assets/djbank-transaction-battery.jpg" alt="Transaction Battery — visual from the Didim team's brochure" width="280"/>
+
+[Award coverage (Korean)](https://www.etnews.com/20261222000345)
+
 ### [MarkLens](https://github.com/davinida/marklens/tree/develop)
 
 Graduation project · Data infrastructure and backend in a team of three
