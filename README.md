@@ -26,8 +26,6 @@ Java 21 · Spring Boot 3 · PostgreSQL 16 · private repository
 
 I helped translate accounting and treasury users' needs into an ERP transaction-history-based account management web PoC. I worked on feature/data planning, HTML prototyping, and the final presentation. The three-level battery helps staff prioritize counterparties, review changes and their reasons, and prepare follow-up actions. This is a prototype, not a deployed banking integration or credit score.
 
-<img src="assets/djbank-transaction-battery.jpg" alt="Transaction Battery — visual from the Didim team's brochure" width="280"/>
-
 [Award coverage (Korean)](https://www.etnews.com/20261222000345)
 
 ### [MarkLens](https://github.com/davinida/marklens/tree/develop)
@@ -73,7 +71,38 @@ We built MORU, an app for sharing routines. 16 of my pull requests were merged i
 
 ## Education & activities
 
-- `2020.03–Present` B.S. in Computer Science & Engineering, Konkuk University
-- `2026` IfSave Dream Semester · ReGrip Gyeonggi Youth Gap Year · MyCo-Kit U300 Growth Track
+### Education
+
+- B.S. in Computer Science & Engineering, Konkuk University (senior, in progress)
+
+### Awards
+
+- `2026.12` **Excellence Award, Future Work Experience project showcase** (team) · DOUZONE Bizon next-generation finance track, leader of the Didim team ([coverage, Korean](https://www.etnews.com/20261222000345))
+- `2025.09` **Encouragement Prize, Hyundae Bulgyo Newspaper Generative AI Content Contest**
+- `2025.06` **Excellence Award, KUIT 5th Hackathon** (team) · KUmmiT
+- `2023` **Commendation during military service** · built and ran a record-keeping system with a colleague
+
+### Selections & recognition
+
+- `2026.11` Certified top 10%, AX Talent War Online Round 1 (Samil PwC)
+- `2026.08` Selected for the KU Global Startup Frontier (GSF) · CES 2027 visit planned
+- `2026.08` Selected for Konkuk University's Dream Semester · IfSave
+- `2026.07` Top 10% in the AX Talent War 1st edition preliminaries, named an "AI Talent"
+- `2026.06` Selected for the Gyeonggi Youth Gap Year program · ReGrip
+- `2026.06` Selected for the U300 Growth Track and THE Waffle 4th cohort (team) · MyCo-Kit
+
+### Activities
+
+- `2025.09–Present` MyCo-Kit, CTO and product development · the team's Wadiz crowdfunding closed at KRW 845,900, 169% of its goal, with 87 backers ([campaign](https://www.wadiz.io/web/campaign/detail/414305))
+- `2025.09–Present` Enactus Konkuk, HR division lead · recruiting, onboarding, and in-house training on AI and OKRs
+- `2025.09–2026` KU Startup Club, 4th and 5th cohorts
+- `2026.07` Completed Hana Social Venture University, 5th cohort
+- `2025.08–2025.12` KT·ENA supporters WeENA, 1st cohort · web variety show planning and a generative AI teaser
+- `2025.08–2025.12` Konkuk University Human Rights Supporters · safety training manual, posters and social media content
+- `2025.03–2025.08` KUIT, Android · MORU
+
+### Certification
+
+- Engineer Information Processing (정보처리기사), Korean national technical qualification
 
 > Project status and test scope follow each project's repository and documents. Where production, clinical or legal performance hasn't been verified, I keep it separate from what's implemented.
