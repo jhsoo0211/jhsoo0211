@@ -87,11 +87,47 @@ FastAPI · SQLAlchemy · Vanilla JS · Canvas 2D · 소프트웨어·시뮬레�
 - **Reliability**: JUnit, pytest, Vitest, Playwright, GitHub Actions, lint/typecheck
 - **Client integration**: TypeScript, Next.js, React, Kotlin, Jetpack Compose
 
-## 학력과 활동
+## 학력
 
 - `2025.03–현재` 건국대학교 컴퓨터공학부 (편입)
-- 2026: 디딤 미래내일 일경험 우수상 · AX인재전쟁 두 차례 상위 10%(7월 다기업 예선·11월 삼일PwC FDE 온라인) · IfSave 드림학기 · ReGrip 경기청년 갭이어 · MyCo-Kit U300 성장트랙 · THE 와플 4기 · 하나 소셜벤처 유니버시티 5기 · 모두의 창업 2기.
-- 2025: KT·ENA WeENA 서포터즈 1기 · 현대불교신문 AI 콘텐츠 공모전 장려상 · KUIT 해커톤 우수상.
-- [수상 및 대외활동 전체](https://jhsoo0211.github.io/#history)
+
+## 활동 기록
+
+### 2026년
+- **12월** · 더존비즈온 × 제주은행 DJ Bank 미래내일 일경험 — 디딤팀 팀장, 거래배터리 PoC, **성과공유회 팀 우수상** (12/21)
+- **12월** · 개인 온톨로지·로컬 AI 업무 시스템 — 경험·근거·맥락 연결 및 검색
+- **11월** · AX인재전쟁 온라인 1회차 삼일PwC FDE 트랙 — **상위 10% 인증** (11/23)
+- **10월** · MyCo-Kit 와디즈 펀딩 — **845,900원 달성(목표 169%, 후원 87명)**
+- **9–12월** · 건국대 드림학기 — IfSave 금융 AI 서비스 기획·백엔드·AI·배포
+- **8월** · KU 글로벌 스타트업 프런티어(GSF) 3기 선발
+- **8월** · Enactus HR AI·OKR 내부교육 — BizPlan 사용법·원출처 검증 시연
+- **7월** · AX인재전쟁 1기 — 6개 기업 공동 출제, **예선 상위 약 10% AI 인재 선정**
+- **7월** · BizPlan PSST 사업계획서 AI 스킬 공개 ([저장소](https://github.com/jhsoo0211/bussiness-planner-skills), 최신 18개 스킬)
+- **7월** · 하나 소셜벤처 유니버시티 5기 수료
+- **6–11월** · 경기청년 갭이어 — 스마트 손 재활 보조 기구 ReGrip
+- **6월** · MyCo-Kit 학생 창업유망팀 U300+ 성장트랙·THE 와플 4기 선정, 제품 웹사이트 제작
+- **5–6월** · 분산 공유 편집 프로그램 — 분산 상호배제·WebSocket 동기화 구현
+- **5월** · 서울동아리 ON 선정 (Enactus)
+- **4–6월** · Learning & Sharing 학습공동체 (MyCo-Kit)
+- **3월–현재** · MarkLens 졸업프로젝트 — 상표 이미지 데이터 정제·유사도 검색
+- **3–6월** · SleepCare — 웨어러블 기반 적응형 수면 알람 IoT
+- **2월** · KU 창업클럽 5기 (MyCo-Kit)
+- **2–3월** · Claude Code 기반 Excel 정리 및 문자 전송 업무 자동화 도구 개발
+- **2026년** · MyCo-Kit 모두의 창업 2기 선정
+
+### 2025년
+- **9월–현재** · Enactus Konkuk HR — 리크루팅·신입 교육 및 조직 운영
+- **9월–현재** · MyCo-Kit(이전 Hush!Room) — CTO·상품개발
+- **9월–2026년 2월** · KU 창업클럽 4기
+- **9월** · 현대불교신문 생성형 AI 콘텐츠 공모전 **장려상**
+- **8–12월** · KT·ENA WeENA 서포터즈 1기 — 생성형 AI 영상 마케팅·웹예능 기획
+- **8–12월** · 건국대 인권서포터즈 — 포스터·SNS 콘텐츠 기획
+- **6월** · KUIT 5기 해커톤 KUmmiT 팀 **우수상**
+- **3–8월** · KUIT Android 루틴 공유 앱 MORU 개발 — 팀 원본 PR 16개 병합
+
+### 2023년
+- **8월** · 군 복무 중 선박 업무 기록 관리 시스템 개발·운영, **부대 표창**
+
+[수상 및 대외활동 전체](https://jhsoo0211.github.io/#history)
 
 > 프로젝트 상태와 검증 범위는 각 저장소와 프로젝트 문서를 따릅니다. 아직 검증하지 않은 운영·임상·법률 성능은 구현한 기능과 구분해 적었습니다.
