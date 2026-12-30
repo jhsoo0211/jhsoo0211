@@ -87,11 +87,47 @@ We built MORU, an app for sharing routines. 16 of my pull requests were merged i
 - **Reliability**: JUnit, pytest, Vitest, Playwright, GitHub Actions, lint/typecheck
 - **Client integration**: TypeScript, Next.js, React, Kotlin, Jetpack Compose
 
-## Education & activities
+## Education
 
-- `2025.03–Present` B.S. in Computer Science & Engineering, Konkuk University (transfer)
-- 2026: DJ Bank team Excellence Award; two AX Talent War Top 10% results (July multi-company prelim, November Samil PwC FDE online round); IfSave Dream Semester; ReGrip Gyeonggi Youth Gap Year; MyCo-Kit U300 Growth Track, The Waffle cohort 4, Hana Social Venture University cohort 5, and 모두의 창업 cohort 2.
-- 2025: KT·ENA WeENA supporters cohort 1; Modern Buddhist Newspaper AI content contest encouragement award; KUIT hackathon Excellence Award.
-- [Full awards and external activities](https://jhsoo0211.github.io/#history)
+- `2025.03–Present` Computer Science & Engineering, Konkuk University (transfer student)
+
+## Activities & Milestones
+
+### 2026
+- **Dec** · DOUZONE Bizon × Jeju Bank DJ Bank work-experience project — team lead, Transaction Battery PoC, **team Excellence Award** (Dec 21).
+- **Dec** · Personal ontology and local AI workflow — structured project evidence and context retrieval.
+- **Nov** · AX Talent War Online Round 1, Samil PwC FDE track — **Top 10% certification** (Nov 23).
+- **Oct** · MyCo-Kit WADIZ crowdfunding — **KRW 845,900 raised (169% of target, 87 backers)**.
+- **Sep–Dec** · Konkuk Dream Semester — IfSave financial AI service, product planning, backend, AI and deployment.
+- **Aug** · Selected for KU Global Startup Frontier (GSF), cohort 3.
+- **Aug** · Enactus HR internal AI & OKR training — demonstrated BizPlan and source verification.
+- **Jul** · AX Talent War cohort 1 — **Top 10% preliminary selection**, across six participating companies.
+- **Jul** · Released BizPlan PSST Business Planner Skills ([repository](https://github.com/jhsoo0211/bussiness-planner-skills)); 18 skills in the current version.
+- **Jul** · Completed Hana Social Venture University, cohort 5.
+- **Jun–Nov** · Gyeonggi Youth Gap Year — ReGrip smart hand rehabilitation prototype.
+- **Jun** · MyCo-Kit selected for U300+ Growth Track and The Waffle, cohort 4; developed the product website.
+- **May–Jun** · Distributed Shared Editor — distributed mutual exclusion and WebSocket synchronization.
+- **May** · Selected for Seoul Club ON (Enactus).
+- **Apr–Jun** · Learning & Sharing study group — MyCo-Kit.
+- **Mar–Present** · MarkLens capstone — trademark image data processing and visual similarity search.
+- **Mar–Jun** · SleepCare — wearable IoT adaptive alarm.
+- **Feb** · KU Startup Club, cohort 5 (MyCo-Kit).
+- **Feb–Mar** · Claude Code-based Excel and SMS workflow automation tool.
+- **2026** · MyCo-Kit selected for All-of-us Startup (모두의 창업), cohort 2.
+
+### 2025
+- **Sep–Present** · Enactus Konkuk HR — recruitment, onboarding and team operations.
+- **Sep–Present** · MyCo-Kit / Hush!Room — CTO and product development.
+- **Sep–Feb 2026** · KU Startup Club, cohort 4.
+- **Sep** · Modern Buddhist Newspaper Generative AI Content Contest — **Encouragement Award**.
+- **Aug–Dec** · KT·ENA WeENA Supporters, cohort 1 — generative AI video marketing and web entertainment planning.
+- **Aug–Dec** · Konkuk University Human Rights Supporters — posters and social media content.
+- **Jun** · KUIT cohort 5 hackathon, KUmmiT team — **Excellence Award**.
+- **Mar–Aug** · KUIT — MORU Android routine-sharing app, 16 merged PRs in the original team repository.
+
+### 2023
+- **Aug** · Military service — developed a record-management system for maritime work and received a unit commendation.
+
+[Full awards and external activities](https://jhsoo0211.github.io/#history)
 
 > Project status and test scope follow each project's repository and documents. Where production, clinical or legal performance hasn't been verified, I keep it separate from what's implemented.
