@@ -93,40 +93,49 @@ We built MORU, an app for sharing routines. 16 of my pull requests were merged i
 
 ## Activities & Milestones
 
-### 2026
-- **Dec** · DOUZONE Bizon × Jeju Bank DJ Bank work-experience project — team lead, Transaction Battery PoC, **team Excellence Award** (Dec 21).
-- **Dec** · Personal ontology and local AI workflow — structured project evidence and context retrieval.
-- **Nov** · AX Talent War Online Round 1, Samil PwC FDE track — **Top 10% certification** (Nov 23).
-- **Oct** · MyCo-Kit WADIZ crowdfunding — **KRW 845,900 raised (169% of target, 87 backers)**.
-- **Sep–Dec** · Konkuk Dream Semester — IfSave financial AI service, product planning, backend, AI and deployment.
-- **Aug** · Selected for KU Global Startup Frontier (GSF), cohort 3.
-- **Aug** · Enactus HR internal AI & OKR training — demonstrated BizPlan and source verification.
-- **Jul** · AX Talent War cohort 1 — **Top 10% preliminary selection**, across six participating companies.
-- **Jul** · Released BizPlan PSST Business Planner Skills ([repository](https://github.com/jhsoo0211/bussiness-planner-skills)); 18 skills in the current version.
-- **Jul** · Completed Hana Social Venture University, cohort 5.
-- **Jun–Nov** · Gyeonggi Youth Gap Year — ReGrip smart hand rehabilitation prototype.
-- **Jun** · MyCo-Kit selected for U300+ Growth Track and The Waffle, cohort 4; developed the product website.
-- **May–Jun** · Distributed Shared Editor — distributed mutual exclusion and WebSocket synchronization.
-- **May** · Selected for Seoul Club ON (Enactus).
-- **Apr–Jun** · Learning & Sharing study group — MyCo-Kit.
-- **Mar–Present** · MarkLens capstone — trademark image data processing and visual similarity search.
-- **Mar–Jun** · SleepCare — wearable IoT adaptive alarm.
-- **Feb** · KU Startup Club, cohort 5 (MyCo-Kit).
-- **Feb–Mar** · Claude Code-based Excel and SMS workflow automation tool.
-- **2026** · MyCo-Kit selected for All-of-us Startup (모두의 창업), cohort 2.
+### Awards & Recognition
 
-### 2025
-- **Sep–Present** · Enactus Konkuk HR — recruitment, onboarding and team operations.
-- **Sep–Present** · MyCo-Kit / Hush!Room — CTO and product development.
-- **Sep–Feb 2026** · KU Startup Club, cohort 4.
-- **Sep** · Modern Buddhist Newspaper Generative AI Content Contest — **Encouragement Award**.
-- **Aug–Dec** · KT·ENA WeENA Supporters, cohort 1 — generative AI video marketing and web entertainment planning.
-- **Aug–Dec** · Konkuk University Human Rights Supporters — posters and social media content.
-- **Jun** · KUIT cohort 5 hackathon, KUmmiT team — **Excellence Award**.
-- **Mar–Aug** · KUIT — MORU Android routine-sharing app, 16 merged PRs in the original team repository.
+- `2026.12` **Excellence Award** — DOUZONE Bizon × Jeju Bank DJ Bank work-experience project, Didim team (team lead)
+- `2026.11` **Top 10% certification** — AX Talent War Online Round 1, Samil PwC FDE track
+- `2026.07` **Top ~10% preliminary selection** — AX Talent War cohort 1, six-company challenge
+- `2025.09` **Encouragement Award** — Modern Buddhist Newspaper Generative AI Content Contest
+- `2025.06` **Excellence Award** — KUIT cohort 5 hackathon, KUmmiT team
+- `2023.08` **Unit commendation** — developed and operated a maritime work record-management system during military service
 
-### 2023
-- **Aug** · Military service — developed a record-management system for maritime work and received a unit commendation.
+### Entrepreneurship & Commercialization
+
+- `2025.09–Present` **MyCo-Kit** (formerly Hush!Room) — CTO & product development, Enactus Konkuk
+  - `2026.10` WADIZ crowdfunding: **KRW 845,900 raised (169% of target, 87 backers)**
+  - `2026` Selected for 모두의 창업 (cohort 2)
+  - `2026.07` Completed Hana Social Venture University, cohort 5
+  - `2026.06` Selected for U300+ Growth Track and The Waffle, cohort 4
+  - `2026.06–Present` Product website development and maintenance
+  - `2026.04–06` Learning & Sharing study group
+  - `2026.02` KU Startup Club, cohort 5
+  - `2025.09–2026.02` KU Startup Club, cohort 4
+
+### AI & Software Projects
+
+- `2026.12` **Personal ontology** — local project evidence and context retrieval, AI workflow automation
+- `2026.10–12` **DJ Bank / Didim** — Transaction Battery web PoC based on accounting and treasury interviews
+- `2026.09–12` **IfSave** — Konkuk Dream Semester; financial AI service planning, backend, AI and deployment
+- `2026.07` **BizPlan** — PSST business-planning AI skills; [public repository](https://github.com/jhsoo0211/bussiness-planner-skills) (18 skills in current release)
+- `2026.06–11` **ReGrip** — Gyeonggi Youth Gap Year, smart hand rehabilitation prototype
+- `2026.06` **Panorama Stitching** — OpenCV image processing pipeline
+- `2026.05–06` **Distributed Shared Editor** — distributed mutual exclusion and WebSocket synchronization
+- `2026.03–Present` **MarkLens** — capstone; trademark image data processing and visual similarity search
+- `2026.03–06` **SleepCare** — wearable IoT adaptive alarm
+- `2026.02–03` **Workflow automation** — Claude Code-based Excel and SMS tool
+- `2025.03–08` **MORU** — KUIT Android routine-sharing app; 16 merged PRs in the original team repository
+
+### Leadership, Education & External Activities
+
+- `2026.08` **KU Global Startup Frontier (GSF)** — cohort 3 selection
+- `2026.08` **AI & OKR internal training** — demonstrated BizPlan and source verification for Enactus members
+- `2026.05` **Seoul Club ON** — Enactus Konkuk selected
+- `2025.09–Present` **Enactus Konkuk HR** — recruitment, onboarding and team operations
+- `2025.08–12` **KT·ENA WeENA Supporters**, cohort 1 — generative AI video marketing and web entertainment planning
+- `2025.08–12` **Konkuk University Human Rights Supporters** — posters and social media content
 
 [Full awards and external activities](https://jhsoo0211.github.io/#history)
 
